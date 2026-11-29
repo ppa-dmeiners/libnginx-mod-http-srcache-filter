@@ -1,3 +1,9 @@
+libnginx-mod-http-srcache-filter (1:0.33-5+ubuntu26.04.1+deb.meiners.net+1.30.8) resolute; urgency=medium
+
+  * New upstream version 1.30.8
+
+ -- David Meiners <david@meiners.net>  Sun, 29 Nov 2026 17:27:50 +0000
+
 libnginx-mod-http-srcache-filter (1:0.33-5+ubuntu26.04.1+deb.meiners.net+1.30.4) resolute; urgency=medium
 
   * New upstream version 1.30.4
